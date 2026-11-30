@@ -27,6 +27,10 @@ Every network is tried on a 50 × 50 field with 100 sensors (sensing range 10, c
 
 Each generation gets a freshly generated random field, so a network can't just memorize one layout. That's also why the fitness line in the GIF jumps around instead of climbing smoothly.
 
+## Where it stands
+
+Honestly, this turned out to be a little out of scope for a 10-week REU. The early results weren't beating existing methods, so I shelved it and put my time into MAGIk instead. I still think there's something here, and I plan to come back to it with more time (and more compute).
+
 ## Running it
 
 ```bash
